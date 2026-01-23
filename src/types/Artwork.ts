@@ -6,4 +6,5 @@ export interface Artwork {
   price: number;
   imageUrl?: string;
   createdAt?: string;
+  sold?: boolean; // Add this
 }
